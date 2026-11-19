@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="HelloWeb/HelloWeb.csproj" />
   <Project Path="HelloWorldApp/HelloWorldApp.csproj" />
+  <Project Path="ObjectOrientedProgrammingIntro/ObjectOrientedProgrammingIntro.csproj" Id="fc455e23-2fcf-4873-b90f-a18f42a67214" />
 </Solution>
