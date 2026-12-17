@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="BusinessLogic.Tests/BusinessLogic.Tests.csproj" />
+  <Project Path="BusinessLogic/BusinessLogic.csproj" />
   <Project Path="HelloWeb/HelloWeb.csproj" />
   <Project Path="HelloWorldApp/HelloWorldApp.csproj" />
   <Project Path="InvoiceApplication/InvoiceApplication.csproj" Id="1f21cce7-0e76-4268-98e6-f2bc5b7d3a72" />
